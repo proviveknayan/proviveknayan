@@ -15,7 +15,7 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-11-28***
+*Intelligence snapshot for **2026-11-29***
 
 ### 1. [Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning](http://arxiv.org/abs/2611.34942v1)
 - **Authors:** Yalin E. Sagduyu, Tugba Erpek | **Published:** `2026-11-25`
