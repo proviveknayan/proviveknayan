@@ -15,19 +15,19 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-11-29***
+*Intelligence snapshot for **2026-11-30***
 
-### 1. [Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning](http://arxiv.org/abs/2611.34942v1)
-- **Authors:** Yalin E. Sagduyu, Tugba Erpek | **Published:** `2026-11-25`
-- **Core Finding:** End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This paper studies AI-native communications with AEs and quan...
+### 1. [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](http://arxiv.org/abs/2611.37957v1)
+- **Authors:** Sohee Yang, Selcuk Gun, Nora Kassner et al. | **Published:** `2026-11-27`
+- **Core Finding:** As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use too...
 
-### 2. [Tokenisation is not in APX](http://arxiv.org/abs/2611.34938v1)
-- **Authors:** Violeta Kastreva, Philip Whittington, Dennis Komm et al. | **Published:** `2026-11-25`
-- **Core Finding:** In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX complexity class. We prove this for direct and bottom-up tokenisation, under b...
+### 2. [Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](http://arxiv.org/abs/2611.37955v1)
+- **Authors:** Anqi Li, Yijia Weng, Yang You et al. | **Published:** `2026-11-27`
+- **Core Finding:** A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, b...
 
-### 3. [Can image generation help visual reasoning? An empirical study](http://arxiv.org/abs/2611.34935v1)
-- **Authors:** Xueyang Yu, Yifan Jing, Taiming Lu et al. | **Published:** `2026-11-25`
-- **Core Finding:** Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together. Across 13 vision-...
+### 3. [Local Matters: Calibration Requirements in Online Conformal Forecasting](http://arxiv.org/abs/2611.37953v1)
+- **Authors:** Manush Sanchela, Pritam Anand | **Published:** `2026-11-27`
+- **Core Finding:** This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models an...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
