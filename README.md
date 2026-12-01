@@ -15,20 +15,9 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-11-30***
+*Intelligence snapshot for **2026-12-01***
 
-### 1. [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](http://arxiv.org/abs/2611.37957v1)
-- **Authors:** Sohee Yang, Selcuk Gun, Nora Kassner et al. | **Published:** `2026-11-27`
-- **Core Finding:** As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use too...
-
-### 2. [Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](http://arxiv.org/abs/2611.37955v1)
-- **Authors:** Anqi Li, Yijia Weng, Yang You et al. | **Published:** `2026-11-27`
-- **Core Finding:** A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, b...
-
-### 3. [Local Matters: Calibration Requirements in Online Conformal Forecasting](http://arxiv.org/abs/2611.37953v1)
-- **Authors:** Manush Sanchela, Pritam Anand | **Published:** `2026-11-27`
-- **Core Finding:** This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models an...
-
+> No new papers indexed today. Check back tomorrow!
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
 
