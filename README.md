@@ -15,9 +15,20 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-01***
+*Intelligence snapshot for **2026-12-03***
 
-> No new papers indexed today. Check back tomorrow!
+### 1. [Synchro: Learning a Unified Video World Model with View-Time Autoregression](http://arxiv.org/abs/2612.04228v1)
+- **Authors:** Zun Wang, Yicong Hong, Chongjian Ge et al. | **Published:** `2026-12-02`
+- **Core Finding:** Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time. We introduce Synchro, a video world model that unifies these settings through view-time autoregression. Synchro ge...
+
+### 2. [Additive write-time verification corrects early-committed visual errors](http://arxiv.org/abs/2612.04227v1)
+- **Authors:** Chenxi He, Pietro Liò | **Published:** `2026-12-02`
+- **Core Finding:** An early mistake during decoding can become a premise for later predictions. Subsequent clauses or turns then stay consistent with that mistake even when the source image or text remains in view, so editing finished text leaves dependent spans corrupted. Here we test how commi...
+
+### 3. [DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?](http://arxiv.org/abs/2612.04225v1)
+- **Authors:** Rohan Nagabhirava, Keerthana Chirumamilla, Changliu Liu | **Published:** `2026-12-02`
+- **Core Finding:** World models have become capable simulators, but they are evaluated almost exclusively on held-out rollouts from the domain they were trained on. A small domain shift, such as a new map of the same game, lighting, textures or enemies, can make their outputs drift even when the...
+
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
 
