@@ -15,7 +15,7 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-04***
+*Intelligence snapshot for **2026-12-05***
 
 ### 1. [Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1)
 - **Authors:** Seokju Cho, Chan Hee Song, Abhishek Badki et al. | **Published:** `2026-12-03`
