@@ -15,19 +15,19 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-06***
+*Intelligence snapshot for **2026-12-07***
 
-### 1. [Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1)
-- **Authors:** Seokju Cho, Chan Hee Song, Abhishek Badki et al. | **Published:** `2026-12-03`
-- **Core Finding:** AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and mo...
+### 1. [Predicting Final Model Behavior with Function Coordinates is Feasible](http://arxiv.org/abs/2612.07984v1)
+- **Authors:** George Stoica, Yashas Samaga, Ali Farhadi et al. | **Published:** `2026-12-04`
+- **Core Finding:** Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will beha...
 
-### 2. [Learning to Learn Experiential Knowledge](http://arxiv.org/abs/2612.06319v1)
-- **Authors:** Tong Chen, Teng Xiao, Mohan Cao et al. | **Published:** `2026-12-03`
-- **Core Finding:** Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although mem...
+### 2. [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](http://arxiv.org/abs/2612.07980v1)
+- **Authors:** Jaden Park, Yiqun Mei, Yong Jae Lee et al. | **Published:** `2026-12-04`
+- **Core Finding:** Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted ...
 
-### 3. [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](http://arxiv.org/abs/2612.06318v1)
-- **Authors:** Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang et al. | **Published:** `2026-12-03`
-- **Core Finding:** Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. Howeve...
+### 3. [Manifold-Weighted Neural Networks](http://arxiv.org/abs/2612.07950v1)
+- **Authors:** Junyu Ren, Lek-Heng Lim | **Published:** `2026-12-04`
+- **Core Finding:** We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog ...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
