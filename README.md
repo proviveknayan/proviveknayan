@@ -15,19 +15,19 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-07***
+*Intelligence snapshot for **2026-12-08***
 
-### 1. [Predicting Final Model Behavior with Function Coordinates is Feasible](http://arxiv.org/abs/2612.07984v1)
-- **Authors:** George Stoica, Yashas Samaga, Ali Farhadi et al. | **Published:** `2026-12-04`
-- **Core Finding:** Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will beha...
+### 1. [EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders](http://arxiv.org/abs/2612.11716v1)
+- **Authors:** Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al. | **Published:** `2026-12-07`
+- **Core Finding:** Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy agai...
 
-### 2. [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](http://arxiv.org/abs/2612.07980v1)
-- **Authors:** Jaden Park, Yiqun Mei, Yong Jae Lee et al. | **Published:** `2026-12-04`
-- **Core Finding:** Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted ...
+### 2. [PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction](http://arxiv.org/abs/2612.11717v1)
+- **Authors:** Yujie Guo, Lingteng Qiu, Yihui Yang et al. | **Published:** `2026-12-07`
+- **Core Finding:** On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligne...
 
-### 3. [Manifold-Weighted Neural Networks](http://arxiv.org/abs/2612.07950v1)
-- **Authors:** Junyu Ren, Lek-Heng Lim | **Published:** `2026-12-04`
-- **Core Finding:** We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog ...
+### 3. [Action Decision Models for Computer Use](http://arxiv.org/abs/2612.11711v1)
+- **Authors:** Zixian Ma, Piotr Teterwak, David An et al. | **Published:** `2026-12-07`
+- **Core Finding:** Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short contin...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
