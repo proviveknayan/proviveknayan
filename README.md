@@ -15,20 +15,9 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-08***
+*Intelligence snapshot for **2026-12-09***
 
-### 1. [EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders](http://arxiv.org/abs/2612.11716v1)
-- **Authors:** Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al. | **Published:** `2026-12-07`
-- **Core Finding:** Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy agai...
-
-### 2. [PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction](http://arxiv.org/abs/2612.11717v1)
-- **Authors:** Yujie Guo, Lingteng Qiu, Yihui Yang et al. | **Published:** `2026-12-07`
-- **Core Finding:** On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligne...
-
-### 3. [Action Decision Models for Computer Use](http://arxiv.org/abs/2612.11711v1)
-- **Authors:** Zixian Ma, Piotr Teterwak, David An et al. | **Published:** `2026-12-07`
-- **Core Finding:** Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short contin...
-
+> No new papers indexed today. Check back tomorrow!
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
 
