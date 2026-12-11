@@ -15,19 +15,19 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-10***
+*Intelligence snapshot for **2026-12-11***
 
-### 1. [Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](http://arxiv.org/abs/2612.15491v1)
-- **Authors:** Yunjae Won, Hyeonbin Hwang, Minjoon Seo et al. | **Published:** `2026-12-09`
-- **Core Finding:** Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-t...
+### 1. [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1)
+- **Authors:** Kartik Narayan, Tian Cao, Zhen Yang et al. | **Published:** `2026-12-10`
+- **Core Finding:** Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after...
 
-### 2. [On the science of autonomous research and discovery I](http://arxiv.org/abs/2612.15488v1)
-- **Authors:** Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada et al. | **Published:** `2026-12-09`
-- **Core Finding:** We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversit...
+### 2. [SoPhy: Physically Plausible Video Generation via Self-Distillation](http://arxiv.org/abs/2612.17344v1)
+- **Authors:** Md Haider Zama, David Romero, Salman Khan et al. | **Published:** `2026-12-10`
+- **Core Finding:** Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigat...
 
-### 3. [AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim](http://arxiv.org/abs/2612.15487v1)
-- **Authors:** Congrong Xu, Siyuan Bian, Jun Gao | **Published:** `2026-12-09`
-- **Core Finding:** Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it w...
+### 3. [Learning Electron Densities for Quantum-Informed Modeling of Biological Systems](http://arxiv.org/abs/2612.17340v1)
+- **Authors:** Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas et al. | **Published:** `2026-12-10`
+- **Core Finding:** All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. ...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
