@@ -15,7 +15,7 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-11***
+*Intelligence snapshot for **2026-12-12***
 
 ### 1. [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1)
 - **Authors:** Kartik Narayan, Tian Cao, Zhen Yang et al. | **Published:** `2026-12-10`
