@@ -15,19 +15,19 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-13***
+*Intelligence snapshot for **2026-12-14***
 
-### 1. [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1)
-- **Authors:** Kartik Narayan, Tian Cao, Zhen Yang et al. | **Published:** `2026-12-10`
-- **Core Finding:** Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after...
+### 1. [SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](http://arxiv.org/abs/2612.19037v1)
+- **Authors:** Qinpei Luo, Ruichun Ma, Xinyu Zhang et al. | **Published:** `2026-12-11`
+- **Core Finding:** Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit...
 
-### 2. [SoPhy: Physically Plausible Video Generation via Self-Distillation](http://arxiv.org/abs/2612.17344v1)
-- **Authors:** Md Haider Zama, David Romero, Salman Khan et al. | **Published:** `2026-12-10`
-- **Core Finding:** Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigat...
+### 2. [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](http://arxiv.org/abs/2612.19034v1)
+- **Authors:** Sara Pieri, Paul Pacaud, Josef Sivic et al. | **Published:** `2026-12-11`
+- **Core Finding:** Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference ov...
 
-### 3. [Learning Electron Densities for Quantum-Informed Modeling of Biological Systems](http://arxiv.org/abs/2612.17340v1)
-- **Authors:** Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas et al. | **Published:** `2026-12-10`
-- **Core Finding:** All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. ...
+### 3. [Beyond Compliance: Norm Internalisation in Multi-Agent Systems](http://arxiv.org/abs/2612.19031v1)
+- **Authors:** Yining Yuan, Weiru Liu, Nirav Ajmeri | **Published:** `2026-12-11`
+- **Core Finding:** Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, ...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
