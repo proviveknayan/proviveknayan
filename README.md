@@ -15,19 +15,19 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-14***
+*Intelligence snapshot for **2026-12-16***
 
-### 1. [SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](http://arxiv.org/abs/2612.19037v1)
-- **Authors:** Qinpei Luo, Ruichun Ma, Xinyu Zhang et al. | **Published:** `2026-12-11`
-- **Core Finding:** Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit...
+### 1. [SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](http://arxiv.org/abs/2612.22962v1)
+- **Authors:** Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu et al. | **Published:** `2026-12-14`
+- **Core Finding:** General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candid...
 
-### 2. [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](http://arxiv.org/abs/2612.19034v1)
-- **Authors:** Sara Pieri, Paul Pacaud, Josef Sivic et al. | **Published:** `2026-12-11`
-- **Core Finding:** Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference ov...
+### 2. [Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis](http://arxiv.org/abs/2612.22960v1)
+- **Authors:** Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam | **Published:** `2026-12-14`
+- **Core Finding:** Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transform...
 
-### 3. [Beyond Compliance: Norm Internalisation in Multi-Agent Systems](http://arxiv.org/abs/2612.19031v1)
-- **Authors:** Yining Yuan, Weiru Liu, Nirav Ajmeri | **Published:** `2026-12-11`
-- **Core Finding:** Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, ...
+### 3. [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](http://arxiv.org/abs/2612.22959v1)
+- **Authors:** Wenrui Bao, Anh Dao, Chetan Choudhary et al. | **Published:** `2026-12-14`
+- **Core Finding:** Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-e...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
