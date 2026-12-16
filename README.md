@@ -17,17 +17,17 @@
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
 *Intelligence snapshot for **2026-12-16***
 
-### 1. [SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](http://arxiv.org/abs/2612.22962v1)
-- **Authors:** Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu et al. | **Published:** `2026-12-14`
-- **Core Finding:** General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candid...
+### 1. [ReSight: Agentic Tracking for Referring Video Object Segmentation](http://arxiv.org/abs/2612.25148v1)
+- **Authors:** Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh et al. | **Published:** `2026-12-15`
+- **Core Finding:** Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist ac...
 
-### 2. [Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis](http://arxiv.org/abs/2612.22960v1)
-- **Authors:** Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam | **Published:** `2026-12-14`
-- **Core Finding:** Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transform...
+### 2. [PokeBot: Physics-Ready Digital Twins from a Phone and a Poke](http://arxiv.org/abs/2612.25144v1)
+- **Authors:** Yuze Cai, Zehao Wen, Justin Ely et al. | **Published:** `2026-12-15`
+- **Core Finding:** Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force ...
 
-### 3. [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](http://arxiv.org/abs/2612.22959v1)
-- **Authors:** Wenrui Bao, Anh Dao, Chetan Choudhary et al. | **Published:** `2026-12-14`
-- **Core Finding:** Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-e...
+### 3. [BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](http://arxiv.org/abs/2612.25139v1)
+- **Authors:** Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo et al. | **Published:** `2026-12-15`
+- **Core Finding:** Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support seve...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
