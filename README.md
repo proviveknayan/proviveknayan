@@ -15,19 +15,19 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-16***
+*Intelligence snapshot for **2026-12-17***
 
-### 1. [ReSight: Agentic Tracking for Referring Video Object Segmentation](http://arxiv.org/abs/2612.25148v1)
-- **Authors:** Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh et al. | **Published:** `2026-12-15`
-- **Core Finding:** Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist ac...
+### 1. [Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](http://arxiv.org/abs/2612.27231v1)
+- **Authors:** Shilong Zhang, Shoufa Chen, Yatai Ji et al. | **Published:** `2026-12-16`
+- **Core Finding:** The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further ar...
 
-### 2. [PokeBot: Physics-Ready Digital Twins from a Phone and a Poke](http://arxiv.org/abs/2612.25144v1)
-- **Authors:** Yuze Cai, Zehao Wen, Justin Ely et al. | **Published:** `2026-12-15`
-- **Core Finding:** Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force ...
+### 2. [Sampling a Language Model by Perturbing Its Weights](http://arxiv.org/abs/2612.27227v1)
+- **Authors:** Akshat Gupta, Alexander Lu, Janice May Lin et al. | **Published:** `2026-12-16`
+- **Core Finding:** Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of...
 
-### 3. [BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](http://arxiv.org/abs/2612.25139v1)
-- **Authors:** Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo et al. | **Published:** `2026-12-15`
-- **Core Finding:** Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support seve...
+### 3. [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](http://arxiv.org/abs/2612.27226v1)
+- **Authors:** Tingyi Yang, Yinghua Zhou, Hao Gu et al. | **Published:** `2026-12-16`
+- **Core Finding:** Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is ins...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
