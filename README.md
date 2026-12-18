@@ -15,19 +15,19 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-17***
+*Intelligence snapshot for **2026-12-18***
 
-### 1. [Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](http://arxiv.org/abs/2612.27231v1)
-- **Authors:** Shilong Zhang, Shoufa Chen, Yatai Ji et al. | **Published:** `2026-12-16`
-- **Core Finding:** The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further ar...
+### 1. [Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](http://arxiv.org/abs/2612.29447v1)
+- **Authors:** Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer et al. | **Published:** `2026-12-17`
+- **Core Finding:** Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit...
 
-### 2. [Sampling a Language Model by Perturbing Its Weights](http://arxiv.org/abs/2612.27227v1)
-- **Authors:** Akshat Gupta, Alexander Lu, Janice May Lin et al. | **Published:** `2026-12-16`
-- **Core Finding:** Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of...
+### 2. [Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring](http://arxiv.org/abs/2612.29444v1)
+- **Authors:** Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker et al. | **Published:** `2026-12-17`
+- **Core Finding:** Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the De...
 
-### 3. [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](http://arxiv.org/abs/2612.27226v1)
-- **Authors:** Tingyi Yang, Yinghua Zhou, Hao Gu et al. | **Published:** `2026-12-16`
-- **Core Finding:** Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is ins...
+### 3. [Joint Discrete Diffusion](http://arxiv.org/abs/2612.29437v1)
+- **Authors:** Andreas Bjerregaard, Ole Winther | **Published:** `2026-12-17`
+- **Core Finding:** Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete di...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
