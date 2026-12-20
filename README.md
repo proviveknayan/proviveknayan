@@ -15,7 +15,7 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-19***
+*Intelligence snapshot for **2026-12-20***
 
 ### 1. [Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](http://arxiv.org/abs/2612.29447v1)
 - **Authors:** Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer et al. | **Published:** `2026-12-17`
