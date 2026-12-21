@@ -15,19 +15,19 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-20***
+*Intelligence snapshot for **2026-12-21***
 
-### 1. [Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](http://arxiv.org/abs/2612.29447v1)
-- **Authors:** Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer et al. | **Published:** `2026-12-17`
-- **Core Finding:** Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit...
+### 1. [CaRP: Confidence and Reliability in Parsing](http://arxiv.org/abs/2612.31361v1)
+- **Authors:** Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey | **Published:** `2026-12-18`
+- **Core Finding:** Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which p...
 
-### 2. [Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring](http://arxiv.org/abs/2612.29444v1)
-- **Authors:** Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker et al. | **Published:** `2026-12-17`
-- **Core Finding:** Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the De...
+### 2. [WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion](http://arxiv.org/abs/2612.31360v1)
+- **Authors:** Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat et al. | **Published:** `2026-12-18`
+- **Core Finding:** Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use....
 
-### 3. [Joint Discrete Diffusion](http://arxiv.org/abs/2612.29437v1)
-- **Authors:** Andreas Bjerregaard, Ole Winther | **Published:** `2026-12-17`
-- **Core Finding:** Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete di...
+### 3. [Optimal Sequential Calibration](http://arxiv.org/abs/2612.31356v1)
+- **Authors:** Georgy Noarov | **Published:** `2026-12-18`
+- **Core Finding:** We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Agai...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
