@@ -15,20 +15,9 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-21***
+*Intelligence snapshot for **2026-12-22***
 
-### 1. [CaRP: Confidence and Reliability in Parsing](http://arxiv.org/abs/2612.31361v1)
-- **Authors:** Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey | **Published:** `2026-12-18`
-- **Core Finding:** Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which p...
-
-### 2. [WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion](http://arxiv.org/abs/2612.31360v1)
-- **Authors:** Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat et al. | **Published:** `2026-12-18`
-- **Core Finding:** Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use....
-
-### 3. [Optimal Sequential Calibration](http://arxiv.org/abs/2612.31356v1)
-- **Authors:** Georgy Noarov | **Published:** `2026-12-18`
-- **Core Finding:** We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Agai...
-
+> No new papers indexed today. Check back tomorrow!
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
 
