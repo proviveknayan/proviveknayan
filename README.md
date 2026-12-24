@@ -15,19 +15,19 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-23***
+*Intelligence snapshot for **2026-12-24***
 
-### 1. [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](http://arxiv.org/abs/2612.37744v1)
-- **Authors:** Chongjun Tu, Wei Cheng, Peng Ye et al. | **Published:** `2026-12-22`
-- **Core Finding:** Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained proje...
+### 1. [Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work](http://arxiv.org/abs/2612.39769v1)
+- **Authors:** Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang | **Published:** `2026-12-23`
+- **Core Finding:** Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a reques...
 
-### 2. [Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies](http://arxiv.org/abs/2612.37735v1)
-- **Authors:** Adnan Faisal, Shiti Chowdhury, Ajwad Abrar | **Published:** `2026-12-22`
-- **Core Finding:** Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced re...
+### 2. [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](http://arxiv.org/abs/2612.39768v1)
+- **Authors:** Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al. | **Published:** `2026-12-23`
+- **Core Finding:** We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GP...
 
-### 3. [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](http://arxiv.org/abs/2612.37731v1)
-- **Authors:** Zhiyang Chen, Fan Long, Zhendong Su | **Published:** `2026-12-22`
-- **Core Finding:** LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raise...
+### 3. [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](http://arxiv.org/abs/2612.39766v1)
+- **Authors:** Yuxuan Zhang, Yiwen Xie, Haoxiang Cao et al. | **Published:** `2026-12-23`
+- **Core Finding:** Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
