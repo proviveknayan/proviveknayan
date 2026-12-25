@@ -15,19 +15,19 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-24***
+*Intelligence snapshot for **2026-12-25***
 
-### 1. [Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work](http://arxiv.org/abs/2612.39769v1)
-- **Authors:** Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang | **Published:** `2026-12-23`
-- **Core Finding:** Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a reques...
+### 1. [WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)
+- **Authors:** Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag | **Published:** `2026-12-24`
+- **Core Finding:** Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generate...
 
-### 2. [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](http://arxiv.org/abs/2612.39768v1)
-- **Authors:** Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al. | **Published:** `2026-12-23`
-- **Core Finding:** We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GP...
+### 2. [WAM Beats VLA on Most Tasks in a Controlled Comparison](http://arxiv.org/abs/2612.41454v1)
+- **Authors:** Ying Wu, Boxuan Dong, Heshuai Li et al. | **Published:** `2026-12-24`
+- **Core Finding:** Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8...
 
-### 3. [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](http://arxiv.org/abs/2612.39766v1)
-- **Authors:** Yuxuan Zhang, Yiwen Xie, Haoxiang Cao et al. | **Published:** `2026-12-23`
-- **Core Finding:** Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that...
+### 3. [Strongly Language-Centric Causal World Models](http://arxiv.org/abs/2612.41447v1)
+- **Authors:** Shengqu Cai, Jiuhai Chen, Zhiyang Xu et al. | **Published:** `2026-12-24`
+- **Core Finding:** World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
