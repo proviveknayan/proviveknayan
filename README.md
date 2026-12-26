@@ -15,7 +15,7 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-25***
+*Intelligence snapshot for **2026-12-26***
 
 ### 1. [WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)
 - **Authors:** Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag | **Published:** `2026-12-24`
