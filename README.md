@@ -15,19 +15,19 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-28***
+*Intelligence snapshot for **2026-12-29***
 
-### 1. [WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)
-- **Authors:** Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag | **Published:** `2026-12-24`
-- **Core Finding:** Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generate...
+### 1. [Reelvolve: Recursively Self-Evolving Code-Video Agents](http://arxiv.org/abs/2612.45391v1)
+- **Authors:** Merrick Lei, Yujia Zhang, Longbin Ji et al. | **Published:** `2026-12-28`
+- **Core Finding:** Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the in...
 
-### 2. [WAM Beats VLA on Most Tasks in a Controlled Comparison](http://arxiv.org/abs/2612.41454v1)
-- **Authors:** Ying Wu, Boxuan Dong, Heshuai Li et al. | **Published:** `2026-12-24`
-- **Core Finding:** Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8...
+### 2. [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](http://arxiv.org/abs/2612.45387v1)
+- **Authors:** Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang et al. | **Published:** `2026-12-28`
+- **Core Finding:** Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and c...
 
-### 3. [Strongly Language-Centric Causal World Models](http://arxiv.org/abs/2612.41447v1)
-- **Authors:** Shengqu Cai, Jiuhai Chen, Zhiyang Xu et al. | **Published:** `2026-12-24`
-- **Core Finding:** World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity...
+### 3. [LexA: Scaling Language Model Adaptation Beyond GPU Memory](http://arxiv.org/abs/2612.45385v1)
+- **Authors:** Woomin Song, JB Kim, Daewon Choi et al. | **Published:** `2026-12-28`
+- **Core Finding:** Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding ban...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
