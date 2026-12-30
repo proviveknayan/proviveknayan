@@ -15,19 +15,19 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-29***
+*Intelligence snapshot for **2026-12-30***
 
-### 1. [Reelvolve: Recursively Self-Evolving Code-Video Agents](http://arxiv.org/abs/2612.45391v1)
-- **Authors:** Merrick Lei, Yujia Zhang, Longbin Ji et al. | **Published:** `2026-12-28`
-- **Core Finding:** Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the in...
+### 1. [Bridging Perceptual and Analytic Dynamics via Function Alignment](http://arxiv.org/abs/2612.47187v1)
+- **Authors:** Yuxuan Wu, Gus Xia | **Published:** `2026-12-29`
+- **Core Finding:** Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapp...
 
-### 2. [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](http://arxiv.org/abs/2612.45387v1)
-- **Authors:** Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang et al. | **Published:** `2026-12-28`
-- **Core Finding:** Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and c...
+### 2. [Toner: Improving Muon and AdamW with Input Geometry](http://arxiv.org/abs/2612.47176v1)
+- **Authors:** Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang et al. | **Published:** `2026-12-29`
+- **Core Finding:** In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight ...
 
-### 3. [LexA: Scaling Language Model Adaptation Beyond GPU Memory](http://arxiv.org/abs/2612.45385v1)
-- **Authors:** Woomin Song, JB Kim, Daewon Choi et al. | **Published:** `2026-12-28`
-- **Core Finding:** Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding ban...
+### 3. [Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](http://arxiv.org/abs/2612.47173v1)
+- **Authors:** Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong | **Published:** `2026-12-29`
+- **Core Finding:** For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generati...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
