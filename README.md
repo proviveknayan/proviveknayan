@@ -15,19 +15,19 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-30***
+*Intelligence snapshot for **2026-12-31***
 
-### 1. [Bridging Perceptual and Analytic Dynamics via Function Alignment](http://arxiv.org/abs/2612.47187v1)
-- **Authors:** Yuxuan Wu, Gus Xia | **Published:** `2026-12-29`
-- **Core Finding:** Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapp...
+### 1. [AnthroVLA: Towards Human-Like Whole-Body Intelligence](http://arxiv.org/abs/2612.49157v1)
+- **Authors:** Xuchuan Chen, Zekun Qi, Yintianrun Zhang et al. | **Published:** `2026-12-30`
+- **Core Finding:** Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): sp...
 
-### 2. [Toner: Improving Muon and AdamW with Input Geometry](http://arxiv.org/abs/2612.47176v1)
-- **Authors:** Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang et al. | **Published:** `2026-12-29`
-- **Core Finding:** In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight ...
+### 2. [In-context calibration enables universal motor decoding across individuals, tasks and species](http://arxiv.org/abs/2612.49156v1)
+- **Authors:** Mu Nan, Changmin Chen, Chenghan Xie et al. | **Published:** `2026-12-30`
+- **Core Finding:** Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a sub...
 
-### 3. [Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](http://arxiv.org/abs/2612.47173v1)
-- **Authors:** Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong | **Published:** `2026-12-29`
-- **Core Finding:** For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generati...
+### 3. [Threat Protection Configuration for AI-Assisted Programming](http://arxiv.org/abs/2612.49152v1)
+- **Authors:** Chao Zhang, Abe Davis | **Published:** `2026-12-30`
+- **Core Finding:** AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand w...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
