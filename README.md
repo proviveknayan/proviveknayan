@@ -15,19 +15,19 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2026-12-31***
+*Intelligence snapshot for **2027-01-01***
 
-### 1. [AnthroVLA: Towards Human-Like Whole-Body Intelligence](http://arxiv.org/abs/2612.49157v1)
-- **Authors:** Xuchuan Chen, Zekun Qi, Yintianrun Zhang et al. | **Published:** `2026-12-30`
-- **Core Finding:** Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): sp...
+### 1. [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](http://arxiv.org/abs/2612.51184v1)
+- **Authors:** Samarth Raina, Vidhi Bhutani, Raj Milind Taware et al. | **Published:** `2026-12-31`
+- **Core Finding:** Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such eff...
 
-### 2. [In-context calibration enables universal motor decoding across individuals, tasks and species](http://arxiv.org/abs/2612.49156v1)
-- **Authors:** Mu Nan, Changmin Chen, Chenghan Xie et al. | **Published:** `2026-12-30`
-- **Core Finding:** Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a sub...
+### 2. [High-dimensional Bayesian Inversion with Black-box Simulators](http://arxiv.org/abs/2612.51164v1)
+- **Authors:** Dhruv V. Patel, Jonghyun Lee, Matthew W. Farthing et al. | **Published:** `2026-12-31`
+- **Core Finding:** Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-o...
 
-### 3. [Threat Protection Configuration for AI-Assisted Programming](http://arxiv.org/abs/2612.49152v1)
-- **Authors:** Chao Zhang, Abe Davis | **Published:** `2026-12-30`
-- **Core Finding:** AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand w...
+### 3. [Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach](http://arxiv.org/abs/2612.51150v1)
+- **Authors:** Ruiyang Huang, Chenxi Wang, Lei Wei et al. | **Published:** `2026-12-31`
+- **Core Finding:** With the rapid development of multi-agent systems (MAS) powered by large language models (LLMs), autonomous agent teams are increasingly deployed for automated software development and data integration, in which specialized agent roles collaborate by handing off intermediate i...
 
 <sub>Daily logs stored in [`data/til/`](./data/til/).</sub>
 <!-- END_DAILY_TIL -->
