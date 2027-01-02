@@ -15,7 +15,7 @@
 
 <!-- START_DAILY_TIL -->
 ## 🔬 Daily TIL (Curated arXiv & Engineering Pulse)
-*Intelligence snapshot for **2027-01-01***
+*Intelligence snapshot for **2027-01-02***
 
 ### 1. [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](http://arxiv.org/abs/2612.51184v1)
 - **Authors:** Samarth Raina, Vidhi Bhutani, Raj Milind Taware et al. | **Published:** `2026-12-31`
